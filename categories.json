@@ -1,0 +1,281 @@
+{
+  "categories": [
+    {
+      "id": 360000681214,
+      "name": "導入をご検討の方",
+      "url": "https://faq.order.airregi.jp/hc/ja/categories/360000681214"
+    },
+    {
+      "id": 360000681234,
+      "name": "初期設定・設定変更",
+      "url": "https://faq.order.airregi.jp/hc/ja/categories/360000681234"
+    },
+    {
+      "id": 360000681254,
+      "name": "使い方",
+      "url": "https://faq.order.airregi.jp/hc/ja/categories/360000681254"
+    },
+    {
+      "id": 360001336873,
+      "name": "トレーニング",
+      "url": "https://faq.order.airregi.jp/hc/ja/categories/360001336873"
+    },
+    {
+      "id": 360001303773,
+      "name": "契約について（料金、申込、支払、請求）",
+      "url": "https://faq.order.airregi.jp/hc/ja/categories/360001303773"
+    },
+    {
+      "id": 360000680833,
+      "name": "お困りのときは",
+      "url": "https://faq.order.airregi.jp/hc/ja/categories/360000680833"
+    },
+    {
+      "id": 900000143026,
+      "name": "初期設定・設定変更（モバイルオーダー 店内版）",
+      "url": "https://faq.order.airregi.jp/hc/ja/categories/900000143026"
+    },
+    {
+      "id": 900000140423,
+      "name": "使い方（モバイルオーダー 店内版）",
+      "url": "https://faq.order.airregi.jp/hc/ja/categories/900000140423"
+    },
+    {
+      "id": 900000143046,
+      "name": "お困りのときは（モバイルオーダー 店内版）",
+      "url": "https://faq.order.airregi.jp/hc/ja/categories/900000143046"
+    },
+    {
+      "id": 25056815272217,
+      "name": "初期設定・設定変更（モバイルオーダー 店外版）",
+      "url": "https://faq.order.airregi.jp/hc/ja/categories/25056815272217"
+    },
+    {
+      "id": 25056846745753,
+      "name": "使い方（モバイルオーダー 店外版）",
+      "url": "https://faq.order.airregi.jp/hc/ja/categories/25056846745753"
+    },
+    {
+      "id": 25056974118937,
+      "name": "お困りのときは（モバイルオーダー 店外版）",
+      "url": "https://faq.order.airregi.jp/hc/ja/categories/25056974118937"
+    },
+    {
+      "id": 14264036735257,
+      "name": "初期設定・設定変更（for POSレジ）",
+      "url": "https://faq.order.airregi.jp/hc/ja/categories/14264036735257"
+    },
+    {
+      "id": 14264243176729,
+      "name": "使い方（for POSレジ）",
+      "url": "https://faq.order.airregi.jp/hc/ja/categories/14264243176729"
+    },
+    {
+      "id": 14264379613209,
+      "name": "お困りのときは（for POSレジ）",
+      "url": "https://faq.order.airregi.jp/hc/ja/categories/14264379613209"
+    },
+    {
+      "id": 25277916938521,
+      "name": "サービス概要",
+      "url": "https://faq.order.airregi.jp/hc/ja/categories/25277916938521"
+    },
+    {
+      "id": 360000811034,
+      "name": "お知らせ",
+      "url": "https://faq.order.airregi.jp/hc/ja/categories/360000811034"
+    },
+    {
+      "id": 4774646681246,
+      "name": "メンテナンス・不具合のお知らせ一覧と対応方法",
+      "url": "https://faq.order.airregi.jp/hc/ja/categories/4774646681246"
+    },
+    {
+      "id": 15818663162393,
+      "name": "Airレジ オーダーからのお知らせ",
+      "url": "https://faq.order.airregi.jp/hc/ja/categories/15818663162393"
+    }
+  ],
+  "sections": [
+    {
+      "id": 25277935254937,
+      "name": "モバイルオーダー",
+      "category_id": 25277916938521,
+      "url": "https://faq.order.airregi.jp/hc/ja/sections/25277935254937"
+    },
+    {
+      "id": 25056975971225,
+      "name": "エラーメッセージが表示されたとき",
+      "category_id": 25056974118937,
+      "url": "https://faq.order.airregi.jp/hc/ja/sections/25056975971225"
+    },
+    {
+      "id": 25056918909849,
+      "name": "マニュアル",
+      "category_id": 25056846745753,
+      "url": "https://faq.order.airregi.jp/hc/ja/sections/25056918909849"
+    },
+    {
+      "id": 25056808654873,
+      "name": "初期設定",
+      "category_id": 25056815272217,
+      "url": "https://faq.order.airregi.jp/hc/ja/sections/25056808654873"
+    },
+    {
+      "id": 15818706954393,
+      "name": "新着情報",
+      "category_id": 15818663162393,
+      "url": "https://faq.order.airregi.jp/hc/ja/sections/15818706954393"
+    },
+    {
+      "id": 15101202619673,
+      "name": "開店前の準備",
+      "category_id": 14264243176729,
+      "url": "https://faq.order.airregi.jp/hc/ja/sections/15101202619673"
+    },
+    {
+      "id": 14264418962585,
+      "name": "エラーメッセージが表示されたとき（for POSレジ）",
+      "category_id": 14264379613209,
+      "url": "https://faq.order.airregi.jp/hc/ja/sections/14264418962585"
+    },
+    {
+      "id": 14264337939353,
+      "name": "オペレーション",
+      "category_id": 14264243176729,
+      "url": "https://faq.order.airregi.jp/hc/ja/sections/14264337939353"
+    },
+    {
+      "id": 14264149718553,
+      "name": "POSレジ連携",
+      "category_id": 14264036735257,
+      "url": "https://faq.order.airregi.jp/hc/ja/sections/14264149718553"
+    },
+    {
+      "id": 900001518623,
+      "name": "初期設定",
+      "category_id": 900000143026,
+      "url": "https://faq.order.airregi.jp/hc/ja/sections/900001518623"
+    },
+    {
+      "id": 900000323246,
+      "name": "エラーメッセージが表示されたとき",
+      "category_id": 900000143046,
+      "url": "https://faq.order.airregi.jp/hc/ja/sections/900000323246"
+    },
+    {
+      "id": 900000314303,
+      "name": "マニュアル",
+      "category_id": 900000140423,
+      "url": "https://faq.order.airregi.jp/hc/ja/sections/900000314303"
+    },
+    {
+      "id": 360000068442,
+      "name": "お問い合わせ",
+      "category_id": 360000681214,
+      "url": "https://faq.order.airregi.jp/hc/ja/sections/360000068442"
+    },
+    {
+      "id": 360003079413,
+      "name": "基本操作",
+      "category_id": 360001336873,
+      "url": "https://faq.order.airregi.jp/hc/ja/sections/360003079413"
+    },
+    {
+      "id": 360002977714,
+      "name": "利用料金",
+      "category_id": 360001303773,
+      "url": "https://faq.order.airregi.jp/hc/ja/sections/360002977714"
+    },
+    {
+      "id": 360001893474,
+      "name": "利用ガイド",
+      "category_id": 360000681254,
+      "url": "https://faq.order.airregi.jp/hc/ja/sections/360001893474"
+    },
+    {
+      "id": 360001802774,
+      "name": "新着情報",
+      "category_id": 360000811034,
+      "url": "https://faq.order.airregi.jp/hc/ja/sections/360001802774"
+    },
+    {
+      "id": 360001505854,
+      "name": "エラーメッセージが表示されたとき",
+      "category_id": 360000680833,
+      "url": "https://faq.order.airregi.jp/hc/ja/sections/360001505854"
+    },
+    {
+      "id": 360001530433,
+      "name": "基本設定",
+      "category_id": 360000681234,
+      "url": "https://faq.order.airregi.jp/hc/ja/sections/360001530433"
+    },
+    {
+      "id": 5044209725086,
+      "name": "特典に関する情報",
+      "category_id": 15818663162393,
+      "url": "https://faq.order.airregi.jp/hc/ja/sections/5044209725086"
+    },
+    {
+      "id": 25057032969881,
+      "name": "その他お困りのとき",
+      "category_id": 25056974118937,
+      "url": "https://faq.order.airregi.jp/hc/ja/sections/25057032969881"
+    },
+    {
+      "id": 25056934837017,
+      "name": "調理業務",
+      "category_id": 25056846745753,
+      "url": "https://faq.order.airregi.jp/hc/ja/sections/25056934837017"
+    },
+    {
+      "id": 25056841020057,
+      "name": "お客様メニュー設定",
+      "category_id": 25056815272217,
+      "url": "https://faq.order.airregi.jp/hc/ja/sections/25056841020057"
+    },
+    {
+      "id": 14264099060377,
+      "name": "基本設定（for POSレジ）",
+      "category_id": 14264036735257,
+      "url": "https://faq.order.airregi.jp/hc/ja/sections/14264099060377"
+    },
+    {
+      "id": 900000314323,
+      "name": "開店業務",
+      "category_id": 900000140423,
+      "url": "https://faq.order.airregi.jp/hc/ja/sections/900000314323"
+    },
+    {
+      "id": 900000314243,
+      "name": "カテゴリー表示設定",
+      "category_id": 900000143026,
+      "url": "https://faq.order.airregi.jp/hc/ja/sections/900000314243"
+    },
+    {
+      "id": 360003079493,
+      "name": "よくある操作",
+      "category_id": 360001336873,
+      "url": "https://faq.order.airregi.jp/hc/ja/sections/360003079493"
+    },
+    {
+      "id": 360001851573,
+      "name": "リリース情報",
+      "category_id": 360000811034,
+      "url": "https://faq.order.airregi.jp/hc/ja/sections/360001851573"
+    },
+    {
+      "id": 360001530573,
+      "name": "ハンディやプリンターがうまく動かないとき",
+      "category_id": 360000680833,
+      "url": "https://faq.order.airregi.jp/hc/ja/sections/360001530573"
+    },
+    {
+      "id": 360001530473,
+      "name": "開店業務",
+      "category_id": 360000681254,
+      "url": "https://faq.order.airregi.jp/hc/ja/sections/360001530473"
+    }
+  ]
+}
